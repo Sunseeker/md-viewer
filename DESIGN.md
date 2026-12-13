@@ -98,7 +98,7 @@ Key SDK facts (verified against installed 0.4.4 + 0.5.4 tarball source):
   ad-hoc signed. Personal use; first-launch right-click-Open.
 - Default-handler registration: one-time Finder Get Info -> Change All, or
   `duti` if present. Documented in README.
-- Repo: ~/Documents/agentic workflows/md-viewer (GitHub: Sunseeker/md-viewer).
+- Repo: ~/repos/md-viewer (GitHub: Sunseeker/md-viewer).
 - SDK pinned at @native-sdk/cli 0.4.4 (0.5.x quarantined <7 days at build
   date). `build.zig` hardcodes the global npm path; revisit when 0.5.x ages.
 
